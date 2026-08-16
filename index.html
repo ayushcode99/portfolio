@@ -1,0 +1,1526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ayush Sahu | Video Editor & Graphic Designer</title>
+
+    <meta name="description"
+          content="Ayush Sahu - Professional Video Editor and Graphic Designer">
+
+    <style>
+
+/* =========================
+   VIDEO PORTFOLIO
+========================== */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.portfolio-card {
+    position: relative;
+
+    min-height: 230px;
+
+    background: #111;
+
+    border: 1px solid #222;
+
+    border-radius: 15px;
+
+    padding: 35px;
+
+    overflow: hidden;
+
+    transition: 0.4s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #ff4d00;
+
+    box-shadow:
+        0 15px 50px rgba(255, 77, 0, 0.15);
+}
+
+.portfolio-number {
+    position: absolute;
+
+    top: 20px;
+    right: 25px;
+
+    font-size: 50px;
+    font-weight: 800;
+
+    color: rgba(255, 77, 0, 0.08);
+}
+
+.portfolio-content {
+    position: relative;
+    z-index: 2;
+}
+
+.portfolio-content h3 {
+    font-size: 24px;
+
+    margin-bottom: 10px;
+}
+
+.portfolio-content p {
+    color: #888;
+
+    max-width: 400px;
+
+    margin-bottom: 25px;
+}
+
+.portfolio-btn {
+    display: inline-block;
+
+    padding: 11px 20px;
+
+    border: 1px solid #ff4d00;
+
+    border-radius: 6px;
+
+    color: #ff4d00;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.portfolio-btn:hover {
+    background: #ff4d00;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+        /* =========================
+           GLOBAL
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #080808;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+
+            background: rgba(8, 8, 8, 0.85);
+            backdrop-filter: blur(15px);
+
+            border-bottom: 1px solid #222;
+        }
+
+        .nav-container {
+            height: 75px;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: #ff4d00;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #ddd;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff4d00;
+        }
+
+
+        /* =========================
+           HERO
+        ========================= */
+.hero {
+    min-height: calc(100vh - 75px);
+
+    display: flex;
+    align-items: center;
+
+    padding-top: 75px;
+
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(255, 77, 0, 0.12),
+            transparent 35%
+        );
+}
+
+       .hero-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 0.7fr;
+
+    align-items: center;
+
+    gap: 50px;
+}
+
+    .small-title {
+    color: #ff4d00;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+
+    animation: wipeText 4s ease-in-out infinite;
+}
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 82px);
+            line-height: 1.05;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #ff4d00;
+        }
+
+        .hero h2 {
+            color: #bbb;
+            font-size: 25px;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 600px;
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 13px 25px;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .primary-btn {
+            background: #ff4d00;
+            color: white;
+        }
+
+        .primary-btn:hover {
+            background: #e64400;
+            transform: translateY(-3px);
+        }
+
+        .secondary-btn {
+            border: 1px solid #444;
+            color: white;
+        }
+
+        .secondary-btn:hover {
+            border-color: #ff4d00;
+            color: #ff4d00;
+        }
+
+
+        /* =========================
+           PROFILE IMAGE
+        ========================= */
+
+.profile-area {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding-right: 20px;
+
+    animation: profileEntry 1.2s ease-out forwards;
+}
+
+.profile-wrapper {
+    width: 180px;
+    height: 234px;
+
+    position: relative;
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    border: 1px solid #333;
+
+   box-shadow:
+    0 0 30px rgba(255, 77, 0, 0.35),
+    0 0 70px rgba(255, 77, 0, 0.25),
+    0 0 120px rgba(255, 77, 0, 0.15);
+
+    transform: translateX(20px);
+
+    animation: photoFloat 4s ease-in-out infinite;
+}
+
+
+        .profile-wrapper::after {
+            content: "";
+
+            position: absolute;
+            inset: 0;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(0,0,0,0.45),
+                    transparent 50%
+                );
+        }
+
+        .profile-wrapper img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+            object-position: center;
+
+            display: block;
+        }
+
+
+        /* =========================
+           GENERAL SECTION
+        ========================= */
+
+        section {
+            padding: 100px 0;
+        }
+        
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title small {
+            color: #ff4d00;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            margin-top: 8px;
+        }
+
+        .section-title p {
+            color: #888;
+            max-width: 600px;
+            margin: 12px auto 0;
+        }
+
+
+        /* =========================
+           ABOUT
+        ========================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            color: #aaa;
+            margin-bottom: 15px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .stat-box {
+            padding: 30px;
+
+            background: #111;
+            border: 1px solid #222;
+
+            border-radius: 12px;
+
+            transition: 0.3s;
+        }
+
+        .stat-box:hover {
+            border-color: #ff4d00;
+            transform: translateY(-5px);
+        }
+
+        .stat-box h3 {
+            color: #ff4d00;
+            font-size: 35px;
+        }
+
+        .stat-box p {
+            color: #aaa;
+        }
+
+
+        /* =========================
+           SKILLS
+        ========================= */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .skill-card {
+            background: #111;
+            border: 1px solid #222;
+
+            padding: 35px 20px;
+
+            text-align: center;
+
+            border-radius: 12px;
+
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            border-color: #ff4d00;
+        }
+
+        .skill-icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .skill-card h3 {
+            margin-bottom: 8px;
+        }
+
+        .skill-card p {
+            color: #888;
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           SERVICES
+        ========================= */
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #111;
+            padding: 35px;
+
+            border-radius: 12px;
+
+            border: 1px solid #222;
+
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: #ff4d00;
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            margin: 15px 0 10px;
+            font-size: 22px;
+        }
+
+        .service-card p {
+            color: #888;
+        }
+
+        .service-number {
+            color: #ff4d00;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           PORTFOLIO
+        ========================= */
+
+        .portfolio-box {
+            min-height: 300px;
+
+            border: 1px dashed #444;
+
+            border-radius: 15px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            text-align: center;
+
+            background: #0d0d0d;
+        }
+
+        .portfolio-box h3 {
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-box p {
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+
+        /* =========================
+           CLIENTS
+        ========================= */
+
+        .client-section {
+            text-align: center;
+        }
+
+        .client-number {
+            font-size: 70px;
+            font-weight: 800;
+            color: #ff4d00;
+        }
+
+        .client-text {
+            font-size: 22px;
+            color: #ccc;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        .contact-box {
+            max-width: 800px;
+            margin: auto;
+
+            background: #111;
+
+            border: 1px solid #222;
+
+            padding: 45px;
+
+            border-radius: 15px;
+
+            text-align: center;
+        }
+
+        .contact-box h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .contact-box p {
+            color: #888;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .contact-info a {
+            color: #ddd;
+        }
+
+        .contact-info a:hover {
+            color: #ff4d00;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            border-top: 1px solid #222;
+            padding: 25px 0;
+            text-align: center;
+            color: #666;
+        }
+
+
+        /* =========================
+           MOBILE MENU
+        ========================= */
+
+        .menu-btn {
+            display: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media(max-width: 900px) {
+        .portfolio-grid {
+    grid-template-columns: 1fr;
+}
+
+         .hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: start;
+    gap: 60px;
+}
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+          .profile-area {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+
+    padding-right: 20px;
+}
+
+            .profile-wrapper {
+                width: 180px;
+                height: 234px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        @media(max-width: 600px) {
+
+            .nav-links {
+                display: none;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .hero h2 {
+                font-size: 20px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 34px;
+            }
+
+            .contact-box {
+                padding: 30px 20px;
+            }
+        }
+        
+        @keyframes photoFloat {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+@keyframes wipeText {
+
+    0% {
+        clip-path: inset(0 100% 0 0);
+        opacity: 0;
+    }
+
+    15% {
+        clip-path: inset(0 0 0 0);
+        opacity: 1;
+    }
+
+    70% {
+        clip-path: inset(0 0 0 0);
+        opacity: 1;
+    }
+
+    100% {
+        clip-path: inset(0 100% 0 0);
+        opacity: 0;
+    }
+
+}
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <nav>
+
+        <div class="container nav-container">
+
+            <div class="logo">
+                Ayush<span>.</span>
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#services">Services</a>
+                </li>
+
+                <li>
+                    <a href="#portfolio">Portfolio</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <div class="menu-btn">
+                ☰
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+
+            <div>
+
+                <div class="small-title">
+                    VIDEO EDITOR & GRAPHIC DESIGNER
+                </div>
+
+                <h1>
+                    Hi, I'm <span>Ayush Sahu</span>
+                </h1>
+
+                <h2>
+                    I turn ideas into engaging visuals.
+                </h2>
+
+                <p>
+                    I'm a Video Editor and Graphic Designer focused on
+                    creating engaging videos, advertisements, reels,
+                    social media content and visual designs that help
+                    brands and creators stand out.
+                </p>
+
+
+                <div class="buttons">
+
+                    <a href="#portfolio"
+                       class="btn primary-btn">
+                        View My Work
+                    </a>
+
+                    <a href="#contact"
+                       class="btn secondary-btn">
+                        Let's Work Together
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE IMAGE -->
+
+            <div class="profile-area">
+
+                <div class="profile-wrapper">
+
+                    <img
+                        src="assets/profile.jpg"
+                        alt="Ayush Sahu - Video Editor"
+                    >
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         ABOUT
+    ========================== -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <small>ABOUT ME</small>
+
+                <h2>Creative Mind. Visual Storyteller.</h2>
+
+                <p>
+                    A little about me and the work I do.
+                </p>
+
+            </div>
+
+
+            <div class="about-grid">
+
+
+                <div class="about-text">
+
+                    <h3>
+                        I create visuals that connect.
+                    </h3>
+
+                    <p>
+                        I'm Ayush Sahu, a Video Editor and Graphic
+                        Designer passionate about transforming ideas
+                        into engaging visual content.
+                    </p>
+
+                    <p>
+                        I work with creators, businesses and brands
+                        to create professional videos, advertisements,
+                        reels, social media content and graphics.
+                    </p>
+
+                    <p>
+                        My goal is simple — create content that looks
+                        professional, communicates clearly and keeps
+                        the audience engaged.
+                    </p>
+
+                </div>
+
+
+                <div class="stats">
+
+                    <div class="stat-box">
+
+                        <h3>150+</h3>
+
+                        <p>
+                            Happy Clients
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-box">
+
+                        <h3>India</h3>
+
+                        <p>
+                            & International Clients
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-box">
+
+                        <h3>4+</h3>
+
+                        <p>
+                            Creative Tools
+                        </p>
+
+                    </div>
+
+
+                    <div class="stat-box">
+
+                        <h3>100%</h3>
+
+                        <p>
+                            Creative Focus
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         SKILLS
+    ========================== -->
+
+    <section id="skills">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <small>MY EXPERTISE</small>
+
+                <h2>Tools I Work With</h2>
+
+                <p>
+                    Software and tools I use to create professional
+                    visual content.
+                </p>
+
+            </div>
+
+
+            <div class="skills-grid">
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        🎬
+                    </div>
+
+                    <h3>Filmora</h3>
+
+                    <p>
+                        Video Editing
+                    </p>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        🎞️
+                    </div>
+
+                    <h3>Premiere Pro</h3>
+
+                    <p>
+                        Professional Video Editing
+                    </p>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        📱
+                    </div>
+
+                    <h3>CapCut</h3>
+
+                    <p>
+                        Reels & Social Media Content
+                    </p>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <div class="skill-icon">
+                        🎨
+                    </div>
+
+                    <h3>Adobe Illustrator</h3>
+
+                    <p>
+                        Graphic Design & Visuals
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         SERVICES
+    ========================== -->
+
+    <section id="services">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <small>WHAT I DO</small>
+
+                <h2>My Services</h2>
+
+            </div>
+
+
+            <div class="services-grid">
+
+
+                <div class="service-card">
+
+                    <span class="service-number">
+                        01
+                    </span>
+
+                    <h3>
+                        Video Editing
+                    </h3>
+
+                    <p>
+                        Professional editing for YouTube videos,
+                        advertisements, reels and social media content.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <span class="service-number">
+                        02
+                    </span>
+
+                    <h3>
+                        Social Media Videos
+                    </h3>
+
+                    <p>
+                        Engaging short-form content designed for
+                        Instagram, YouTube Shorts and other platforms.
+                    </p>
+
+                </div>
+
+
+                <div class="service-card">
+
+                    <span class="service-number">
+                        03
+                    </span>
+
+                    <h3>
+                        Graphic Design
+                    </h3>
+
+                    <p>
+                        Creative graphics, promotional designs and
+                        visual content for brands and businesses.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         PORTFOLIO
+    ========================== -->
+
+<!-- =========================
+     PORTFOLIO
+========================== -->
+
+<section id="portfolio">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <small>MY WORK</small>
+
+            <h2>Selected Projects</h2>
+
+            <p>
+                A selection of my recent video editing projects.
+            </p>
+
+        </div>
+
+
+        <div class="portfolio-grid">
+
+
+            <!-- VIDEO 01 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    01
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 01</h3>
+
+                    <p>
+                        Short-form video editing & creative content.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/DYzd01Sy-6H/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 02 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    02
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 02</h3>
+
+                    <p>
+                        Reels editing and engaging visual content.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/DZkqscTyAec/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 03 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    03
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 03</h3>
+
+                    <p>
+                        Creative video editing and storytelling.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/Db5rF59jYnD/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 04 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    04
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 04</h3>
+
+                    <p>
+                        Professional short-form video editing.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/DbvR1zoDQpS/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 05 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    05
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 05</h3>
+
+                    <p>
+                        Social media video editing and design.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/DYMjp0oB-50/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 06 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    06
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 06</h3>
+
+                    <p>
+                        Engaging reels and creative video content.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/DaQIX8gSekI/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 07 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    07
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 07</h3>
+
+                    <p>
+                        Creative editing for social media content.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/DZjtX1-xCGN/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO 08 -->
+            <div class="portfolio-card">
+
+                <div class="portfolio-number">
+                    08
+                </div>
+
+                <div class="portfolio-content">
+
+                    <h3>Video Editing Project 08</h3>
+
+                    <p>
+                        Professional reel editing and visual storytelling.
+                    </p>
+
+                    <a href="https://www.instagram.com/reel/DbQOL9FPcq7/"
+                       target="_blank"
+                       class="portfolio-btn">
+                        Watch Video →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- =========================
+         CLIENTS
+    ========================== -->
+
+    <section>
+
+        <div class="container client-section">
+
+            <div class="section-title">
+
+                <small>CLIENTS</small>
+
+                <h2>Trusted By</h2>
+
+            </div>
+
+
+            <div class="client-number">
+                150+
+            </div>
+
+            <div class="client-text">
+                Happy Clients Across India & Abroad
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONTACT
+    ========================== -->
+
+    <section id="contact">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <small>GET IN TOUCH</small>
+
+                <h2>Let's Work Together</h2>
+
+                <p>
+                    Have a project in mind? Let's create something
+                    amazing together.
+                </p>
+
+            </div>
+
+
+            <div class="contact-box">
+
+                <h2>
+                    Start a Project
+                </h2>
+
+                <p>
+                    I'm available for video editing and graphic
+                    design projects.
+                </p>
+
+
+                <div class="contact-info">
+
+                    <a href="tel:8859243527">
+                        📞 8859243527
+                    </a>
+
+                    <a href="mailto:harpalsahu88588@gmail.com">
+                        ✉️ harpalsahu88588@gmail.com
+                    </a>
+
+                </div>
+
+
+               <a
+    href="https://wa.me/918859243527"
+    target="_blank"
+    class="btn primary-btn"
+>
+    Hire Me
+</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 Ayush Sahu. All Rights Reserved.
+            </p>
+
+            <p>
+                Video Editor • Graphic Designer
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
